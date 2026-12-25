@@ -1,3 +1,76 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# Diffusers With the ShivamShrirao DreamBooth Colab for Stable Diffusion
+
+**The Diffusers fork by ShivamShrirao, known for the Google Colab notebook that trains Stable Diffusion on your own face with DreamBooth on a free GPU, as in our 2022 tutorial.**
+
+<a href="https://www.patreon.com/posts/75970805"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="Stable Diffusion AI Avatars From Your Selfies: Free Lensa Alternative"></a>
+<a href="https://furkangozukara.com/apps/stable-diffusion-ai-avatars-from-your-selfies-free-lensa-alternative/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=mnCY8uM7E50"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This copy is made for SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[Stable Diffusion AI Avatars From Your Selfies: Free Lensa Alternative](https://www.patreon.com/posts/75970805)**
+>
+> Not a member, or have a question about the SECourses files? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [ShivamShrirao/diffusers](https://github.com/ShivamShrirao/diffusers)
+
+Diffusers is Hugging Face's library of diffusion models for images and audio. The fork by ShivamShrirao, copied here, became popular for its DreamBooth training script and the Colab notebook in `examples/dreambooth`.
+
+Our 2022 tutorial trains a face with that notebook and makes AI avatars from it. The Patreon post holds the code that replaces the image generation cell. For new projects, use the current trainers linked below, such as the Musubi Tuner app.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=mnCY8uM7E50"><img src="https://img.youtube.com/vi/mnCY8uM7E50/maxresdefault.jpg" width="100%" alt="Free AI Avatars of Your Own Face: I Trained Stable Diffusion on My Selfies (DreamBooth, 2022)"></a><br><a href="https://www.youtube.com/watch?v=mnCY8uM7E50"><b>Free AI Avatars of Your Own Face: I Trained Stable Diffusion on My Selfies (DreamBooth, 2022)</b></a><br><a href="https://furkangozukara.com/videos/transform-your-selfie-into-a-stunning-ai-avatar-with-stable-diffusion/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=2yGGorOxtbA"><img src="https://img.youtube.com/vi/2yGGorOxtbA/maxresdefault.jpg" width="100%" alt="Skip the Training: Generate Images With SD 2.1, 1.5 and Custom Models in the DreamBooth Colab (2022)"></a><br><a href="https://www.youtube.com/watch?v=2yGGorOxtbA"><b>Skip the Training: Generate Images With SD 2.1, 1.5 and Custom Models in the DreamBooth Colab (2022)</b></a><br><a href="https://furkangozukara.com/videos/how-to-use-sd-2-1-custom-models-on-google-colab-for-training-with/">Chapters, notes and transcript</a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=kIyqAdd_i10"><img src="https://img.youtube.com/vi/kIyqAdd_i10/maxresdefault.jpg" width="100%" alt="Don&#x27;t Lose Your Colab DreamBooth Training: Continue, Copy and Download It (Stable Diffusion, 2023)"></a><br><a href="https://www.youtube.com/watch?v=kIyqAdd_i10"><b>Don&#x27;t Lose Your Colab DreamBooth Training: Continue, Copy and Download It (Stable Diffusion, 2023)</b></a><br><a href="https://furkangozukara.com/videos/stable-diffusion-google-colab-continue-directory-transfer-clone/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [Stable Diffusion AI Avatars From Your Selfies: Free Lensa Alternative](https://furkangozukara.com/apps/stable-diffusion-ai-avatars-from-your-selfies-free-lensa-alternative/): Stable Diffusion DreamBooth turns your selfies into stunning AI avatars for free in Google Colab, better than Lensa and with your photos kept private.
+- [LoRA and Fine-Tuning Training: Kohya, Musubi Tuner, OneTrainer, AI Toolkit](https://furkangozukara.com/topics/lora-training/): Train your own LoRAs and full checkpoints (FLUX, Qwen Image, Wan, SDXL, SD 1.5): 1-click trainer installers, the best configs, full tutorials and our training research.
+- [How to Train a LoRA on a Low VRAM GPU (6 GB and 8 GB)](https://furkangozukara.com/guides/train-lora-on-low-vram-gpu/): Train LoRA on low VRAM GPU cards with 6 GB or 8 GB. See which models and trainers fit, how block swap and FP8 cut VRAM, and how to free VRAM before you start.
+- [AI Model Training Tutorials: LoRA, DreamBooth & Fine-Tuning (Kohya, OneTrainer)](https://furkangozukara.com/playlists/master-stable-diffusion-dreambooth/): Train AI image and video models on your own photos: LoRA training, DreamBooth and full fine-tuning for Stable Diffusion, SDXL, FLUX, Qwen Image, Wan and more.
+
+## 🧩 Related SECourses apps and posts
+
+- **[Musubi Tuner App: 1-Click LoRA & Fine-Tune Training With 435 Presets](https://www.patreon.com/posts/137551634)**: SECourses Musubi Tuner trains LoRAs and full fine-tunes of Qwen Image, Wan 2.2, FLUX 2, Z Image and LTX 2.3 on Windows or cloud GPUs with 435 ready presets. ([guide](https://furkangozukara.com/apps/musubi-tuner-app-1-click-lora-fine-tune-training-with-435-presets/))
+- **[Ostris AI-Toolkit 1-Click Installers: LoRA Training on Windows & Cloud](https://www.patreon.com/posts/140089077)**: Ostris AI-Toolkit installs automatically on Windows, RunPod, SimplePod and Massed Compute and is now patched to train on custom single-file base models. ([guide](https://furkangozukara.com/apps/ostris-ai-toolkit-1-click-installers-lora-training-on-windows-cloud/))
+
+## ❓ Questions and answers
+
+**Can I train Stable Diffusion on my face for free?**
+
+Yes. The first video above does it in Google Colab on a free Tesla T4 with 32 photos; the training took about 1 hour and 38 minutes.
+
+**Where is the code from the video?**
+
+It is attached to the [AI avatars post on Patreon](https://www.patreon.com/posts/75970805).
+
+**What should I use for training today?**
+
+The [Musubi Tuner app](https://www.patreon.com/posts/137551634) trains LoRAs and full fine-tunes of current models such as Qwen Image and Wan 2.2.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 <p align="center">
     <br>
     <img src="https://github.com/huggingface/diffusers/raw/main/docs/source/imgs/diffusers_library.jpg" width="400"/>
